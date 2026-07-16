@@ -4,8 +4,6 @@ Integrations engineer with 5 years of experience building production systems fro
 
 Lately I've been building AI-adjacent tooling: LLM integrations, embeddings, and local-first systems.
 
-Currently open to new opportunities.
-
 ---
 
 ## What I Build
