@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Verify the GitHub profile repo. Contract: ~/Code/docs/CONVENTIONS.md "./check".
+set -euo pipefail
+cd "$(dirname "$0")"
+# shellcheck source=/dev/null
+source "$HOME/Code/tools/workspace/lib/check.sh"
+secrets
+pass
